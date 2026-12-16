@@ -1,5 +1,5 @@
 import 'package:crcrme_material_theme/crcrme_material_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'screens/button_showcase.dart';
 import 'screens/dialog_showcase.dart';
